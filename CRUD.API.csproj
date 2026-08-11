@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CRUD.API.DataAccess\CRUD.API.DataAccess.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="CRUD.API.IntegrationTests\**\*.cs" />
+    <Compile Remove="CRUD.API.UnitTests\**\*.cs" />
+    <Content Remove="CRUD.API.IntegrationTests\**" />
+    <Content Remove="CRUD.API.UnitTests\**" />
+    <None Remove="CRUD.API.IntegrationTests\**" />
+    <None Remove="CRUD.API.UnitTests\**" />
+    <EmbeddedResource Remove="CRUD.API.IntegrationTests\**" />
+    <EmbeddedResource Remove="CRUD.API.UnitTests\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+  </ItemGroup>
+
+</Project>
