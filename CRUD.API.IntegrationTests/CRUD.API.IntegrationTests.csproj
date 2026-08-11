@@ -23,11 +23,11 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="..\..\CRUD.API.SQLDB\dbo\Tables\*.sql">
+    <Content Include="..\CRUD.API.SQLDB\dbo\Tables\*.sql">
       <Link>Scripts\%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="..\..\CRUD.API.SQLDB\dbo\StoredProcedures\*.sql">
+    <Content Include="..\CRUD.API.SQLDB\dbo\StoredProcedures\*.sql">
       <Link>Scripts\%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>

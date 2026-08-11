@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\CRUD.API.DataAccess\CRUD.API.DataAccess.csproj" />
+    <ProjectReference Include="CRUD.API.DataAccess\CRUD.API.DataAccess.csproj" />
   </ItemGroup>
 
   <ItemGroup>
@@ -17,12 +17,19 @@
   <ItemGroup>
     <Compile Remove="CRUD.API.IntegrationTests\**\*.cs" />
     <Compile Remove="CRUD.API.UnitTests\**\*.cs" />
+    <Compile Remove="CRUD.API.DataAccess\**\*.cs" />
     <Content Remove="CRUD.API.IntegrationTests\**" />
     <Content Remove="CRUD.API.UnitTests\**" />
+    <Content Remove="CRUD.API.DataAccess\**" />
+    <Content Remove="CRUD.API.SQLDB\**" />
     <None Remove="CRUD.API.IntegrationTests\**" />
     <None Remove="CRUD.API.UnitTests\**" />
+    <None Remove="CRUD.API.DataAccess\**" />
+    <None Remove="CRUD.API.SQLDB\**" />
     <EmbeddedResource Remove="CRUD.API.IntegrationTests\**" />
     <EmbeddedResource Remove="CRUD.API.UnitTests\**" />
+    <EmbeddedResource Remove="CRUD.API.DataAccess\**" />
+    <EmbeddedResource Remove="CRUD.API.SQLDB\**" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,0 +1,10 @@
+CREATE TABLE [dbo].[Users]
+(
+    [Id] UNIQUEIDENTIFIER NOT NULL,
+    [FirstName] NVARCHAR(100) NOT NULL,
+    [LastName] NVARCHAR(100) NOT NULL,
+    [Email] NVARCHAR(256) NOT NULL,
+    [Dob] DATE NOT NULL,
+    CONSTRAINT [PK_Users] PRIMARY KEY CLUSTERED ([Id] ASC),
+    CONSTRAINT [UQ_Users_Email] UNIQUE ([Email])
+);
